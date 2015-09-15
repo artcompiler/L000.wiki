@@ -8,7 +8,7 @@ Sum of two number values.
 
 #### Examples
 
-[**add** 10 20..](http://www.graffiticode.com/item?id=14052)
+[**add** 10 20](http://www.graffiticode.com/item?id=14052)
 
 #### Errors
 
