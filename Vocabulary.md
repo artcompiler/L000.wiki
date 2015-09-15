@@ -20,7 +20,7 @@ Sum of two number values.
 
 #### Definition
 
-**style** _record_ _*_ -> _*_
+**style** _record_ _object_ -> _object_
 
 Set the CSS style.
 
