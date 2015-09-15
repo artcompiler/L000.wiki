@@ -2,7 +2,7 @@
 
 #### Definition
 
-**add** _number_ _number_ -> _number_
+**add** _number_ _number_ -> _node_
 
 Sum of two number values.
 
@@ -20,7 +20,7 @@ Sum of two number values.
 
 #### Definition
 
-**style** _record_ _graph_ -> _graph_
+**style** _record_ _node_ -> _node_
 
 Set the CSS style.
 
