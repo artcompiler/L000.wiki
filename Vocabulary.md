@@ -8,8 +8,8 @@ Sum of two number values.
 
 #### Examples
 
-`add 10 20`
-> `30`
+
+[`add 10 10`](http://www.graffiticode.com/item?id=14050)
 
 `add "foo" "bar"`
 > ERROR _Argument is not a number._
