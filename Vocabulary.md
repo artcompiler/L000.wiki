@@ -2,7 +2,7 @@
 
 #### Definition
 
-**add** _number_ _number_ : _number_
+**add** _number_ _number_ -> _number_
 
 Sum of two number values.
 
