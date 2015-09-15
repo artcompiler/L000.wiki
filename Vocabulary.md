@@ -1,10 +1,12 @@
 # add
 
+#### Definition
+
 **add** _number_ _number_ : _number_
 
 Sum of two number values.
 
-##### Examples
+#### Examples
 
 `add 10 20`
 > `30`
@@ -12,6 +14,6 @@ Sum of two number values.
 `add "foo" "bar"`
 > ERROR _Argument is not a number._
 
-##### Errors
+#### Errors
 
 _Argument is not a number._
